@@ -33,14 +33,14 @@ export interface Credential {
 export const profile = {
   handle: "irostub",
   name: "니로",
-  role: "Backend Engineer",
-  tagline: "확장성과 구조를 고민하는 백엔드 엔지니어",
+  role: "Product Engineer",
+  tagline: "기본에 충실하게, 끝까지 만들어 운영하는 엔지니어",
   location: "Seoul, Republic of Korea",
   /** 비우면 명함 카드에서 이메일 줄이 숨겨진다. */
   email: "",
   /** Hero 오른쪽 요약 카드 */
   facts: [
-    { label: "Focus", value: "Backend · Kubernetes · Distributed Systems" },
+    { label: "Focus", value: "Full-Stack · Kubernetes · Automation" },
     { label: "Stack", value: "Java · Go · Spring" },
     { label: "Since", value: "2018" },
     { label: "Writing", value: "nirobase.me" },
@@ -48,12 +48,13 @@ export const profile = {
   github: { label: "github.com/irostub", href: "https://github.com/irostub" },
   blog: { label: "nirobase.me", href: "https://nirobase.me" },
   about: [
-    "세상에 이로운 변화를 주는 소프트웨어를 만들고 싶은 백엔드 엔지니어입니다.",
+    "세상에 이로운 변화를 주는 소프트웨어를 만들고 싶은 프로덕트 엔지니어입니다.",
     "Java와 Go를 주 언어로 쓰고, Spring 위에서 확장성과 구조를 중요하게 여기는 서버를 설계합니다. 쿠버네티스 모니터링 SaaS를 만들며 분산 시스템과 클라우드 네이티브 환경을 깊게 다뤘습니다.",
+    "AI와 자동화를 적극적으로 쓰지만, 설계·테스트·운영 같은 기본은 직접 챙깁니다. 빨리 만드는 것보다 오래 돌아가는 것을 중요하게 여깁니다.",
     "만든 것은 직접 운영합니다. 집에 둔 서버에서 여러 웹 서비스를 컨테이너로 띄워 배포부터 모니터링까지 운영하고 있습니다. 기록하고 정리하는 일을 좋아해서, 배운 것은 블로그에 남깁니다.",
   ],
   stats: [
-    { value: "5+", label: "years in backend" },
+    { value: "5+", label: "years building software" },
     { value: "5×", label: "faster distributed query" },
     { value: "90%", label: "agent load cut" },
   ],
@@ -70,7 +71,7 @@ export const experiences: Experience[] = [
   {
     period: "2025.09 — 2025.11",
     org: "어치브모먼트 (Blaybus)",
-    role: "Backend Engineer",
+    role: "Product Engineer",
     summary: "Node.js 기반 백엔드 개발.",
     highlights: ["현대차 보안 요건 달성으로 고객사 계약 유지에 기여"],
   },
@@ -99,7 +100,7 @@ export const experiences: Experience[] = [
   {
     period: "2021.02 — 2021.07",
     org: "인조이웍스",
-    role: "Backend Engineer",
+    role: "Product Engineer",
     summary: "Java · Spring 기반 서비스 백엔드 개발.",
     highlights: [
       "정산 엑셀 출력 자동화",
