@@ -1,0 +1,12 @@
+# 서버 배포 정보 (deploy-new-service가 읽는다). 비밀값은 넣지 않는다.
+schema: 1
+name: portfolio
+subdomain: info
+image: ghcr.io/irostub/portfolio
+port: 8080
+health:
+  path: /healthz
+env: []
+database: false
+volume: false
+access: false
