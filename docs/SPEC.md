@@ -42,10 +42,12 @@
 - 2단계(선택): 프로젝트 상세 모달, 영문 버전, OG 이미지.
 
 ## 배포
-- 이미지: `nginx:stable-alpine`, `listen 80; listen [::]:80;`
+- 이미지: `nginxinc/nginx-unprivileged:stable-alpine`(비root), `listen 8080; listen [::]:8080;`. 배포 템플릿이 `cap_drop: ALL` + `no-new-privileges`라 root로 시작하는 기본 nginx 이미지는 뜨지 않는다.
+- 헬스체크: `/healthz` → 200 `ok`.
+- 배포 정보: `deploy/service.yaml`(서버 `deploy-new-service`가 master에서 읽는다).
 - 서브도메인: `info.nirobase.me`
 - 공개 사이트(Access 없음).
-- 처음 배포는 사용자가 서버에서 `deploy-new-service portfolio`.
+- 처음 배포는 사용자가 서버에서 `sudo deploy-new-service portfolio`.
 
 ## 테스트
 프론트 전용이라 테스트 코드 없음. 기준은 `tsc --noEmit` + `vite build` + PR Check의 `docker build`.
