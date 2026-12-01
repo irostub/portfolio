@@ -38,7 +38,13 @@ export const profile = {
   location: "Seoul, Republic of Korea",
   /** 비우면 명함 카드에서 이메일 줄이 숨겨진다. */
   email: "",
-  photo: "/me.png",
+  /** Hero 오른쪽 요약 카드 */
+  facts: [
+    { label: "Focus", value: "Backend · Kubernetes · Distributed Systems" },
+    { label: "Stack", value: "Java · Go · Spring" },
+    { label: "Since", value: "2018" },
+    { label: "Writing", value: "nirobase.me" },
+  ],
   github: { label: "github.com/irostub", href: "https://github.com/irostub" },
   blog: { label: "nirobase.me", href: "https://nirobase.me" },
   about: [

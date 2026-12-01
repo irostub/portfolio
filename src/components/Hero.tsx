@@ -22,9 +22,14 @@ export function Hero() {
             {profile.location}
           </p>
         </div>
-        <div className="hero-photo rise" style={{ "--d": "300ms" } as CSSProperties}>
-          <img src={profile.photo} alt={`${profile.name} 프로필 사진`} width={572} height={801} />
-        </div>
+        <dl className="hero-aside rise" style={{ "--d": "300ms" } as CSSProperties}>
+          {profile.facts.map((f) => (
+            <div key={f.label}>
+              <dt>{f.label}</dt>
+              <dd>{f.value}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
       <a className="scroll-cue" href="#about" aria-label="아래로 스크롤">
         <span>Scroll</span>

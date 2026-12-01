@@ -13,4 +13,3 @@ npm install && npm run dev
 ## 내용 고치기
 
 - 사이트에 보이는 문구와 데이터는 전부 `src/content.ts`에서 고친다.
-- 프로필 사진은 `public/me.png`를 같은 이름으로 교체한다.
