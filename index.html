@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>irostub — Product Engineer</title>
+    <meta name="description" content="오래 사랑받는 제품을 만드는 프로덕트 엔지니어 irostub(니로)의 포트폴리오." />
+    <meta name="theme-color" content="#0a0a0b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="irostub — Product Engineer" />
+    <meta property="og:description" content="오래 사랑받는 제품을 만드는 프로덕트 엔지니어 irostub(니로)의 포트폴리오." />
+    <meta property="og:url" content="https://info.nirobase.me" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.dataset.theme = t;
+        document
+          .querySelector('meta[name="theme-color"]')
+          .setAttribute("content", t === "light" ? "#f6f3ec" : "#0a0a0b");
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>이 페이지는 JavaScript가 필요합니다.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
