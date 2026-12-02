@@ -136,7 +136,7 @@ export const projects: Project[] = [
     description:
       "오락실 매니아를 위한 오락실 검색 서비스. 2023년 출시 때 백엔드와 인프라를 맡았고, 2026년 서비스를 다시 열어 운영하고 있습니다.",
     stack: ["Spring Boot", "Java", "Kubernetes", "Docker"],
-    links: [{ label: "gorakulist.kr", href: "https://www.gorakulist.kr" }],
+    links: [{ label: "goraku.nirobase.me", href: "https://goraku.nirobase.me" }],
   },
   {
     name: "Lotto Monitoring",
